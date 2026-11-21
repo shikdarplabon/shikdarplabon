@@ -40,10 +40,6 @@
 ![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-## 📈 GitHub Stats
-
-![Plabon's GitHub stats](https://github-readme-stats.vercel.app/api?username=shikdarplabon&show_icons=true&theme=dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shikdarplabon&layout=compact&theme=dark)
 
 ## 📫 Connect with me
 - GitHub: [@shikdarplabon](https://github.com/shikdarplabon)
